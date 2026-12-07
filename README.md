@@ -208,6 +208,11 @@ The addon reacts to the game's events, does at most one update per frame, and li
 
 Saved in your `WTF` folder as `SmokedAuras.lua`: shared groups in the account's `SavedVariables`, everything else in each character's. Copy those files to back up your setup.
 
+## Support
+
+SmokedAuras is free. If you enjoy it and would like to leave a tip, you can do so on Ko-fi:
+<https://ko-fi.com/apaki>
+
 ## Licence
 
 SmokedAuras is free software under the [GNU General Public License, version 3](LICENSE).
