@@ -1,0 +1,16 @@
+## Interface: 70300
+## Title: SmokedAuras |cff999999editor|r
+## Notes: The editor of SmokedAuras: groups, icons, positions. Loaded only when you open it (/smokedauras).
+## Author: Apaki
+## Version: 1.1.0
+## Dependencies: SmokedAuras
+## LoadOnDemand: 1
+
+Window.lua
+Palette.lua
+Editor.lua
+AlertEditor.lua
+Share.lua
+Presets.lua
+PresetImport.lua
+OwnIcons.lua

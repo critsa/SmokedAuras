@@ -1,0 +1,18 @@
+## Interface: 70300
+## Title: SmokedAuras
+## Notes: Your abilities with their cooldowns, their buffs and your procs, in groups you place on screen. Light: it only reacts to the game's events. /smokedauras or /sa
+## Author: Apaki
+## Version: 1.1.0
+## SavedVariables: SmokedAurasDB
+## SavedVariablesPerCharacter: SmokedAurasCharDB
+
+Config.lua
+Core.lua
+Glow.lua
+Icon.lua
+Groups.lua
+ProcList.lua
+Abilities.lua
+Auras.lua
+Alerts.lua
+Button.lua
