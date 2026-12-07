@@ -1,8 +1,8 @@
 # SmokedAuras
 
-A light addon for **World of Warcraft: Legion 7.3.5** that shows your cooldowns, buffs, procs and alerts as icons you place on screen.
+A lightweight WeakAuras alternative: an addon for **World of Warcraft: Legion 7.3.5** (WoW Legion) that shows your cooldowns, buffs, procs and alerts as icons you place on screen.
 
-It is a small alternative to WeakAuras for people who need those things and no more: no custom code, no combat log, and no work at all until you make a group.
+It is for people who need those things and no more: no custom code, no combat log, and no work at all until you make a group.
 
 ## What it does
 
